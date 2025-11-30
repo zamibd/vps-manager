@@ -1,0 +1,85 @@
+# Test files
+test_*.php
+/tests
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+*.sublime-project
+
+# Node modules (if used)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Composer
+vendor/
+composer.lock
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Temporary files
+*.log
+*.tmp
+*.temp
+*.cache
+
+# Session files
+/sessions
+*.sess
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Dependencies
+/vendor
+/node_modules
+
+# Configuration overrides
+config.local.php
+settings.local.php
+
+# Database backups
+*.sql.bak
+*.sql.gz
+
+# Cache directories
+/cache
+/.cache
+
+# Temporary directories
+/tmp
+/temp
+
+# Upload directories (if applicable)
+/uploads
+/files
+
+# Documentation build files
+/docs/_build
+
+# Others
+.gitkeep
